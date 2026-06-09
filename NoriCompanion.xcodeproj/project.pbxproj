@@ -1,0 +1,451 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		14F000AEE8BC901B69A365E5 /* NoriCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C14A455A286C80BE62BFF92 /* NoriCompanionApp.swift */; };
+		45CF0B9AD8AFF3A18AC13D2C /* NoriWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48D57A01A12BA4D207706D92 /* NoriWidgetBundle.swift */; };
+		5F69A34BDD65A425B88D5DE1 /* NoriCompanionLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 96A77DB55D3F66C761E7EFE5 /* NoriCompanionLiveActivity.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		B24078E809D8FE306BD9CBB7 /* ProtocolAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBE79B2A5B59C636F078CDD4 /* ProtocolAttributes.swift */; };
+		C2DC7AF8B9C07E44C10B9F71 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38B05C35AD6ED82EEB45F8C2 /* RootView.swift */; };
+		CAD8F02B41ED02EEE4DB98DD /* ProtocolAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBE79B2A5B59C636F078CDD4 /* ProtocolAttributes.swift */; };
+		D865546018A2DD5E63F4A2AE /* PlanEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0306CA29688B51B9AF10C42C /* PlanEngine.swift */; };
+		EA2BE23DF1A0CF323F33C3A6 /* NoriModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C2CA539CA754B373687360 /* NoriModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F783E683C64D3AA9091C4096 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C37502ED7E05960AE949FA33 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6BC2E693A0F7248762AE4503;
+			remoteInfo = NoriCompanionLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BB9F25F8FC92AAA9C0C17BDF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5F69A34BDD65A425B88D5DE1 /* NoriCompanionLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0306CA29688B51B9AF10C42C /* PlanEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanEngine.swift; sourceTree = "<group>"; };
+		103127756FE15EB7E3F755B8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		26E7D2FBC26F7DFC677CAA03 /* NoriCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NoriCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2C14A455A286C80BE62BFF92 /* NoriCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoriCompanionApp.swift; sourceTree = "<group>"; };
+		38B05C35AD6ED82EEB45F8C2 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		48D57A01A12BA4D207706D92 /* NoriWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoriWidgetBundle.swift; sourceTree = "<group>"; };
+		85C2CA539CA754B373687360 /* NoriModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoriModels.swift; sourceTree = "<group>"; };
+		96A77DB55D3F66C761E7EFE5 /* NoriCompanionLiveActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NoriCompanionLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CCB6E6815CEFD5B18F3E9BE1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FBE79B2A5B59C636F078CDD4 /* ProtocolAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProtocolAttributes.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		6B3545072D76BFD0FE4FD562 /* NoriCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				CCB6E6815CEFD5B18F3E9BE1 /* Info.plist */,
+				2C14A455A286C80BE62BFF92 /* NoriCompanionApp.swift */,
+				0306CA29688B51B9AF10C42C /* PlanEngine.swift */,
+				F952956DA92D7F819F3E16C1 /* Models */,
+				D29172A8815EF59D76929DC2 /* Views */,
+			);
+			path = NoriCompanion;
+			sourceTree = "<group>";
+		};
+		74D76D1E043D9C028BB67443 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				26E7D2FBC26F7DFC677CAA03 /* NoriCompanion.app */,
+				96A77DB55D3F66C761E7EFE5 /* NoriCompanionLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A5FD0FD4692B4F5AC1CDB305 /* NoriCompanionLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				103127756FE15EB7E3F755B8 /* Info.plist */,
+				48D57A01A12BA4D207706D92 /* NoriWidgetBundle.swift */,
+				FBE79B2A5B59C636F078CDD4 /* ProtocolAttributes.swift */,
+			);
+			path = NoriCompanionLiveActivity;
+			sourceTree = "<group>";
+		};
+		ABFBA9E654B4403E4B4FC12D = {
+			isa = PBXGroup;
+			children = (
+				6B3545072D76BFD0FE4FD562 /* NoriCompanion */,
+				A5FD0FD4692B4F5AC1CDB305 /* NoriCompanionLiveActivity */,
+				74D76D1E043D9C028BB67443 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D29172A8815EF59D76929DC2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				38B05C35AD6ED82EEB45F8C2 /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F952956DA92D7F819F3E16C1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				85C2CA539CA754B373687360 /* NoriModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6BC2E693A0F7248762AE4503 /* NoriCompanionLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7D7451DD7229D97C5A0A64F /* Build configuration list for PBXNativeTarget "NoriCompanionLiveActivity" */;
+			buildPhases = (
+				D6D9F579A24DED84054B2588 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NoriCompanionLiveActivity;
+			packageProductDependencies = (
+			);
+			productName = NoriCompanionLiveActivity;
+			productReference = 96A77DB55D3F66C761E7EFE5 /* NoriCompanionLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8F0F86B8A0E332E18F1294F8 /* NoriCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 06447E3A5F88E29827893CA4 /* Build configuration list for PBXNativeTarget "NoriCompanion" */;
+			buildPhases = (
+				8A48C3301A28AD4439AA98C6 /* Sources */,
+				BB9F25F8FC92AAA9C0C17BDF /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CCB2C11C8242FD791EB2A2CA /* PBXTargetDependency */,
+			);
+			name = NoriCompanion;
+			packageProductDependencies = (
+			);
+			productName = NoriCompanion;
+			productReference = 26E7D2FBC26F7DFC677CAA03 /* NoriCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C37502ED7E05960AE949FA33 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					6BC2E693A0F7248762AE4503 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					8F0F86B8A0E332E18F1294F8 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 37A50F7152DC4C777249F66F /* Build configuration list for PBXProject "NoriCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ABFBA9E654B4403E4B4FC12D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8F0F86B8A0E332E18F1294F8 /* NoriCompanion */,
+				6BC2E693A0F7248762AE4503 /* NoriCompanionLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8A48C3301A28AD4439AA98C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14F000AEE8BC901B69A365E5 /* NoriCompanionApp.swift in Sources */,
+				EA2BE23DF1A0CF323F33C3A6 /* NoriModels.swift in Sources */,
+				D865546018A2DD5E63F4A2AE /* PlanEngine.swift in Sources */,
+				CAD8F02B41ED02EEE4DB98DD /* ProtocolAttributes.swift in Sources */,
+				C2DC7AF8B9C07E44C10B9F71 /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6D9F579A24DED84054B2588 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45CF0B9AD8AFF3A18AC13D2C /* NoriWidgetBundle.swift in Sources */,
+				B24078E809D8FE306BD9CBB7 /* ProtocolAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CCB2C11C8242FD791EB2A2CA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6BC2E693A0F7248762AE4503 /* NoriCompanionLiveActivity */;
+			targetProxy = F783E683C64D3AA9091C4096 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3E81D1E54CB3C98D276D931C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		673BABAF11C56F7DF1DF21E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = NoriCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.noricompanion.NoriCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8FC9B350998C729ACAD456A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		ADEFB58619C8E6C3111D684A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = NoriCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.noricompanion.NoriCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D109699EF7F190C47413E971 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = NoriCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.noricompanion.NoriCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F32EE6877D935949540F6526 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = NoriCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.noricompanion.NoriCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		06447E3A5F88E29827893CA4 /* Build configuration list for PBXNativeTarget "NoriCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				673BABAF11C56F7DF1DF21E1 /* Debug */,
+				ADEFB58619C8E6C3111D684A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		37A50F7152DC4C777249F66F /* Build configuration list for PBXProject "NoriCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E81D1E54CB3C98D276D931C /* Debug */,
+				8FC9B350998C729ACAD456A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A7D7451DD7229D97C5A0A64F /* Build configuration list for PBXNativeTarget "NoriCompanionLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F32EE6877D935949540F6526 /* Debug */,
+				D109699EF7F190C47413E971 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C37502ED7E05960AE949FA33 /* Project object */;
+}

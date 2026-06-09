@@ -1,0 +1,55 @@
+name: NoriCompanion
+options:
+  bundleIdPrefix: com.sushanth.noricompanion
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    GENERATE_INFOPLIST_FILE: YES
+
+targets:
+  NoriCompanion:
+    type: application
+    platform: iOS
+    sources:
+      - path: NoriCompanion
+      - path: NoriCompanionLiveActivity/ProtocolAttributes.swift
+    dependencies:
+      - target: NoriCompanionLiveActivity
+        embed: true
+        codeSign: true
+    info:
+      path: NoriCompanion/Info.plist
+      properties:
+        CFBundleDisplayName: Nori
+        UILaunchScreen:
+          UIColorName: ""
+        NSHealthShareUsageDescription: We read Apple Health data (HRV, sleep, steps, recovery) to surface the right protocol at the right time on your Lock Screen.
+        NSSupportsLiveActivities: true
+        UIBackgroundModes:
+          - remote-notification
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+
+  NoriCompanionLiveActivity:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: NoriCompanionLiveActivity
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sushanth.noricompanion.NoriCompanion.LiveActivity
+    info:
+      path: NoriCompanionLiveActivity/Info.plist
+      properties:
+        CFBundleDisplayName: Nori Activity
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
